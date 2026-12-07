@@ -27,8 +27,7 @@ jobs:
         with:
           context: ./
           push: true
-          tags: moisesgc/webacademy:latest
-          
+          tags: carlosdocker053/webacademy:latest
 
   deploy:
     runs-on: ubuntu-latest
