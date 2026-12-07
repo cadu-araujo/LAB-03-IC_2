@@ -30,7 +30,7 @@ jobs:
           tags: carlosdocker053/webacademy:latest
 
   deploy:
-    runs-on: ubuntu-latest # push novamente
+    runs-on: ubuntu-latest
     needs: build
     steps:
       - name: Fazendo deploy
